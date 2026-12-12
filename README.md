@@ -7,8 +7,8 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/AhmadBabatunde/ahmad_tijani">
-    <img src="https://img.shields.io/badge/Portfolio-0b5d42?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://ahmad-tijani.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0b5d42?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/tijani-ahmad-babatunde-7a1b98270/">
     <img src="https://img.shields.io/badge/LinkedIn-101828?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
