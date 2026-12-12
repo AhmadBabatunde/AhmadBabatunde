@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Core Capabilities: Quantitative Research, Data Science &amp; ML, Data &amp; AI Systems">
+  <defs>
+    <style>
+      .idx { font: 500 10.5px "JetBrains Mono", Consolas, monospace; fill: #0b5d42; letter-spacing: 1px; }
+      .title { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #101828; }
+      .line { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #475467; }
+    </style>
+  </defs>
+
+  <!-- Pillar 1 -->
+  <rect x="1" y="1" width="286" height="174" rx="10" fill="#faf8f4" stroke="#e4e1d8" stroke-width="1.2" />
+  <text x="22" y="32" class="idx">01 · QUANTITATIVE RESEARCH</text>
+  <text x="22" y="56" class="title">Alpha, Risk &amp; Econometrics</text>
+  <line x1="22" y1="69" x2="265" y2="69" stroke="#e4e1d8" stroke-width="1" />
+  <text x="22" y="92" class="line">Stochastic Models · ARIMA-GARCH</text>
+  <text x="22" y="112" class="line">Gaussian HMM · Regime Detection</text>
+  <text x="22" y="132" class="line">Black-Litterman · Markowitz · Kelly</text>
+  <text x="22" y="152" class="line">VaR · PD · Monte Carlo · DCF · MT5</text>
+
+  <!-- Pillar 2 -->
+  <rect x="307" y="1" width="286" height="174" rx="10" fill="#faf8f4" stroke="#e4e1d8" stroke-width="1.2" />
+  <text x="328" y="32" class="idx">02 · DATA SCIENCE &amp; ML</text>
+  <text x="328" y="56" class="title">Deep Learning &amp; Modeling</text>
+  <line x1="328" y1="69" x2="571" y2="69" stroke="#e4e1d8" stroke-width="1" />
+  <text x="328" y="92" class="line">PyTorch · TensorFlow · Scikit-Learn</text>
+  <text x="328" y="112" class="line">XGBoost · Time Series · Spatial</text>
+  <text x="328" y="132" class="line">BERT · DistilBERT · Gemma 2B LoRA</text>
+  <text x="328" y="152" class="line">YOLOv8 · K-Means · PCA · Word2Vec</text>
+
+  <!-- Pillar 3 -->
+  <rect x="613" y="1" width="286" height="174" rx="10" fill="#faf8f4" stroke="#e4e1d8" stroke-width="1.2" />
+  <text x="634" y="32" class="idx">03 · DATA &amp; AI SYSTEMS</text>
+  <text x="634" y="56" class="title">Pipelines, Agents &amp; BI</text>
+  <line x1="634" y1="69" x2="877" y2="69" stroke="#e4e1d8" stroke-width="1" />
+  <text x="634" y="92" class="line">Python · SQL (Postgres, MySQL) · C++</text>
+  <text x="634" y="112" class="line">Pandas · NumPy · SciPy · Statsmodels</text>
+  <text x="634" y="132" class="line">FastAPI · LangGraph · RAG · Pinecone</text>
+  <text x="634" y="152" class="line">Scrapy · Docling · Power BI · Dash</text>
+</svg>
